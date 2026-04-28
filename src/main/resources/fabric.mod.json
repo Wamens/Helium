@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "id": "helium",
+  "version": "${version}",
+  "name": "Helium",
+  "description": "Client-side performance and HUD mod focused on practical Fabric 1.21.11 FPS wins.",
+  "authors": [],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-datagen": [
+      "dev.wamens.client.HeliumDataGenerator"
+    ],
+    "client": [
+      "dev.wamens.client.HeliumClient"
+    ],
+    "main": [
+      "dev.wamens.Helium"
+    ]
+  },
+  "mixins": [
+    "helium.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}"
+  }
+}
